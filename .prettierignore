@@ -1,2 +1,3 @@
 # Keep the upstream vendored rules byte-for-byte for easier updates.
 tools/oxlint/anti-slop/
+.opencode/skills/*/references/rat-stack-original.md

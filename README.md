@@ -25,6 +25,11 @@ project-local skills in `.opencode/skills/` automatically:
 - `effect-work`: Effect services, schemas, errors, and tests.
 - `effect-ui`: guidance for a future UI, without installing one now.
 - `alchemy-infra`: guidance for future cloud resources, without deploying now.
+- `learn`, `learn-alchemy`, `learn-rat-stack`: explain concepts during work or
+  explore Rat Stack as a separate reference project.
+- `add-a-capability`, `add-a-store`: adapt Rat Stack design ideas to the task
+  without assuming its packages or storage already exist here.
 
-The skills are short starting points, not copied application code. Each points
-to version-matched sources and asks for proof through the project checks.
+The skills are starting points, not copied application code. The five Rat Stack
+skills keep their original text under `references/` for comparison; their
+project-local entrypoints explain which parts apply to this starter.

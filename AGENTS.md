@@ -9,8 +9,9 @@ hand; it has no product architecture to preserve yet.
 - Read the affected code and tests. For Effect APIs, start with the installed
   `node_modules/effect/AGENTS.md` and package source rather than guessing from
   examples written for another version.
-- `.opencode/skills/` has optional starting points for Effect, Effect UI, and
-  Alchemy. Follow the sources relevant to the task, not every guide at once.
+- `.opencode/skills/` has optional starting points for Effect, Effect UI,
+  Alchemy, and Rat Stack ideas. The Rat Stack references describe an external
+  project; their packages and commands are not installed here.
 - When revisiting lint guardrails, remind the user about the deferred
   [Landmines test-flake rules](https://github.com/interfere-inc/landmines)
   and Rat Stack's project-specific pattern rules. Evaluate them against this
