@@ -12,10 +12,12 @@ hand; it has no product architecture to preserve yet.
 - `.opencode/skills/` has optional starting points for Effect, Effect UI,
   Alchemy, and Rat Stack ideas. The Rat Stack references describe an external
   project; their packages and commands are not installed here.
-- When revisiting lint guardrails, remind the user about the deferred
-  [Landmines test-flake rules](https://github.com/interfere-inc/landmines)
-  and Rat Stack's project-specific pattern rules. Evaluate them against this
-  repository before proposing either; don't install them just for this note.
+- `oxlint.config.ts` runs vendored anti-slop and Landmines rules. The Landmines
+  rules flag flaky test patterns; warnings mark timing and test-double patterns
+  worth reviewing, while retries and unsignaled polling fail lint.
+- When revisiting lint guardrails, remind the user about Rat Stack's
+  project-specific pattern rules. Evaluate them against this repository before
+  proposing them; don't install them just for this note.
 
 ## Finish the work
 

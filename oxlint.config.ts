@@ -11,6 +11,7 @@ export default defineConfig({
     "dist/**",
     "coverage/**",
     "tools/oxlint/anti-slop/**",
+    "tools/oxlint/landmines/**",
   ],
   jsPlugins: [
     { name: "anti-slop", specifier: "./tools/oxlint/anti-slop/index.ts" },
@@ -18,6 +19,7 @@ export default defineConfig({
     { name: "effect-tests", specifier: "./tools/oxlint/effect-tests.ts" },
     { name: "directive-reason", specifier: "./tools/oxlint/directive-reason.ts" },
     { name: "boundaries", specifier: "./tools/oxlint/boundaries.ts" },
+    { name: "landmines", specifier: "./tools/oxlint/landmines/index.ts" },
   ],
   rules: {
     "no-debugger": "error",
@@ -52,6 +54,11 @@ export default defineConfig({
     "effect-tests/no-manual-effect-runtime-in-tests": "error",
     "directive-reason/require-reason": "error",
     "boundaries/no-server-imports-in-client": "error",
+    "landmines/no-fixed-sleep": "warn",
+    "landmines/no-flake-masking": "error",
+    "landmines/no-flake-masking-timeout": ["warn", { check: "timeout" }],
+    "landmines/no-test-doubles": "warn",
+    "landmines/no-unsignaled-poll": "error",
   },
   overrides: [
     {
