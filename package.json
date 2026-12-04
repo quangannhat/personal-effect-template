@@ -1,0 +1,35 @@
+{
+  "name": "effect-agent-starter",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node src/main.ts",
+    "typecheck": "effect-tsrs diagnostics --project tsconfig.json --strict --type-check",
+    "lint": "oxlint --type-aware .",
+    "format:check": "oxfmt --check .",
+    "format": "oxfmt .",
+    "test": "vitest run",
+    "check": "pnpm typecheck && pnpm lint && pnpm format:check && pnpm test"
+  },
+  "dependencies": {
+    "effect": "4.2.0"
+  },
+  "devDependencies": {
+    "@cloudflare/oxlint-config": "0.2.0",
+    "@effect/vitest": "4.2.0",
+    "@oxlint/plugins": "1.96.0",
+    "@types/node": "24.19.4",
+    "@yielded/effect-tsrs": "0.2.3",
+    "oxfmt": "0.81.0",
+    "oxlint": "1.96.0",
+    "oxlint-tsgolint": "7.0.2009",
+    "tsrs": "7.1.0-beta.tsrs9",
+    "typescript": "7.0.2",
+    "vitest": "5.1.2"
+  },
+  "engines": {
+    "node": ">=24.18.0"
+  },
+  "packageManager": "pnpm@11.29.0"
+}
