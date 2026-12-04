@@ -22,6 +22,8 @@ If `pnpm` is not on your PATH, enable Corepack shims or use `corepack pnpm`.
 Read `AGENTS.md` for the repository boundaries. OpenCode discovers the
 project-local skills in `.opencode/skills/` automatically:
 
+- `effect-discovery`: find and verify an existing solution in the pinned Effect
+  version before implementing common functionality from scratch.
 - `effect-work`: Effect services, schemas, errors, and tests.
 - `effect-ui`: guidance for a future UI, without installing one now.
 - `alchemy-infra`: guidance for future cloud resources, without deploying now.
@@ -33,3 +35,13 @@ project-local skills in `.opencode/skills/` automatically:
 The skills are starting points, not copied application code. The five Rat Stack
 skills keep their original text under `references/` for comparison; their
 project-local entrypoints explain which parts apply to this starter.
+
+## Solutions index
+
+Keep this index small and add entries when work discovers a useful,
+version-verified project pattern. Link to the implementation and tests rather
+than copying documentation.
+
+| Problem                                       | Preferred starting point                     | Example                                                                     |
+| --------------------------------------------- | -------------------------------------------- | --------------------------------------------------------------------------- |
+| Effect API or common capability is unfamiliar | `.opencode/skills/effect-discovery/SKILL.md` | Search the installed `effect` package and verify against its pinned version |
