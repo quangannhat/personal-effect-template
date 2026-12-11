@@ -1,0 +1,19 @@
+{
+  "type": "module",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "lint": "oxlint .",
+    "lint:effect": "effect-language-service diagnostics --project tsconfig.json",
+    "debug": "sentry local run --session app --"
+  },
+  "dependencies": {
+    "@sentry/effect": "^11.25.0"
+  },
+  "devDependencies": {
+    "@cloudflare/oxlint-config": "^0.2.0",
+    "@effect/language-service": "^0.87.5",
+    "oxlint": "^1.94.0",
+    "sentry": "^4.8.0",
+    "tsrs": "^7.1.0-rc.3"
+  }
+}
