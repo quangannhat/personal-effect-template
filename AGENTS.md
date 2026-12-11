@@ -10,6 +10,12 @@ Before writing any Effect code, first read `node_modules/effect/AGENTS.md`
 If you need to learn more about particular Effect apis and concepts that the
 guide doesn't cover, search through the source code in `node_modules/effect/src`.
 
+Before hand-writing a common capability (CLI parsing, SQL, config, validation,
+file or process I/O), search `node_modules/effect/src` for an existing module
+and use it if it fits. Read configuration with `Config`, not `process.env`.
+Decode external data with `Schema`. If you still write your own, say what you
+searched and why it did not fit.
+
 ## Tracing
 
 Spans are how you debug this code. Add them as you write it, not after a bug.
@@ -21,21 +27,21 @@ Spans are how you debug this code. Add them as you write it, not after a bug.
 
 To debug, run the program under local Sentry, then read what it recorded:
 
-| Step | Command |
-| --- | --- |
-| Run | `npm run debug -- <command>`, e.g. `npm run debug -- node src/main.ts` |
-| List traces and logs | `npx sentry local event list app --json` |
-| Span tree, attributes, status | `npx sentry local event view app <eventId> --json` |
-| Clear before the next run | `npx sentry local session reset app` |
+| Step                          | Command                                                                |
+| ----------------------------- | ---------------------------------------------------------------------- |
+| Run                           | `npm run debug -- <command>`, e.g. `npm run debug -- node src/main.ts` |
+| List traces and logs          | `npx sentry local event list app --json`                               |
+| Span tree, attributes, status | `npx sentry local event view app <eventId> --json`                     |
+| Clear before the next run     | `npx sentry local session reset app`                                   |
 
 ## Verify
 
-Run before calling a change done:
+Run `npm run check` before calling a change done. It runs:
 
-| Command | Catches |
-| --- | --- |
-| `npm run typecheck` | TypeScript errors |
-| `npm run lint:effect` | Effect diagnostics: floating Effects, untagged errors, missing `return yield*` |
-| `npm run lint` | oxlint: floating Promises, unsafe `any`, unused code |
+| Command                | Catches                                                                                              |
+| ---------------------- | ---------------------------------------------------------------------------------------------------- |
+| `npm run typecheck`    | TypeScript errors and Effect diagnostics: floating Effects, untagged errors, missing `return yield*` |
+| `npm run lint`         | oxlint: floating Promises, unsafe `any`, unused code                                                 |
+| `npm run format:check` | Formatting; fix with `npm run format`                                                                |
 
 - Fix the finding. Disable a rule only with a comment that says why.
