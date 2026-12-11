@@ -2,15 +2,15 @@
 
 Agent instructions and checks for a project that uses Effect v4.
 
-| File                     | Merge into the project                                                                                                                                                      |
-| ------------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `AGENTS.md`              | Add both sections. `## Learning more about Effect` is the block from Effect's [`effect-ts` skill](https://github.com/Effect-TS/skills/blob/main/skills/effect-ts/SKILL.md). |
-| `tsconfig.json`          | Add `$schema`, `types` and the `plugins` entry to the existing `compilerOptions`. TypeScript 7 loads no `@types` package unless `types` names it.                           |
-| `package.json`           | Add `"type": "module"`, the scripts and the dependencies. Replace an existing `typecheck`.                                                                                  |
-| `oxlint.config.ts`       | Copy as is.                                                                                                                                                                 |
-| `src/telemetry.ts`       | Copy; provide `TelemetryLive` at the program edge and pass `teardown` to `runMain`.                                                                                         |
-| `test/telemetry.test.ts` | Copy; an example `it.effect` test, and `vitest run` fails with no test files.                                                                                               |
-| `.gitignore`             | Add missing lines.                                                                                                                                                          |
+| File                     | Merge into the project                                                                                                                                                                                                   |
+| ------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| `AGENTS.md`              | Add both sections. `## Learning more about Effect` is the block from Effect's [`effect-ts` skill](https://github.com/Effect-TS/skills/blob/main/skills/effect-ts/SKILL.md).                                              |
+| `tsconfig.json`          | Add `$schema`, the options and the `plugins` entry to the existing `compilerOptions`. TypeScript 7 loads no `@types` package unless `types` names it; `.ts` import paths need `allowImportingTsExtensions` and `noEmit`. |
+| `package.json`           | Add `"type": "module"`, the scripts and the dependencies. Replace an existing `typecheck`.                                                                                                                               |
+| `oxlint.config.ts`       | Copy as is.                                                                                                                                                                                                              |
+| `src/telemetry.ts`       | Copy; provide `TelemetryLive` at the program edge and pass `teardown` to `runMain`.                                                                                                                                      |
+| `test/telemetry.test.ts` | Copy; an example `it.effect` test, and `vitest run` fails with no test files.                                                                                                                                            |
+| `.gitignore`             | Add missing lines.                                                                                                                                                                                                       |
 
 ## Requirements
 

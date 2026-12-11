@@ -46,6 +46,6 @@ Run `npm run check` before calling a change done. It runs:
 | `npm run typecheck`    | TypeScript errors and Effect diagnostics: floating Effects, untagged errors, missing `return yield*` |
 | `npm run lint`         | oxlint: floating Promises, unsafe `any`, unused code                                                 |
 | `npm run format:check` | Formatting; fix with `npm run format`                                                                |
-| `npm run test`         | Behavior regressions: the `it.effect` tests in `test/`                                              |
+| `npm run test`         | Behavior regressions: the `it.effect` tests in `test/`                                               |
 
 - Fix the finding. Disable a rule only with a comment that says why.

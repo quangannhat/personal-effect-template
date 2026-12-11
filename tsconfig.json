@@ -2,6 +2,8 @@
   "$schema": "./node_modules/@effect/tsgo/schema.json",
   "compilerOptions": {
     "types": ["node"],
+    "allowImportingTsExtensions": true,
+    "noEmit": true,
     "plugins": [
       {
         "name": "@effect/language-service",
